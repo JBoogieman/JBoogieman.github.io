@@ -1,0 +1,12 @@
+title: JBoogieman's Notebook
+description: Guides, manuals, and software I actually trust.
+author: Justin
+url: "https://jboogieman.github.io"
+theme: minima
+github_username: JBoogieman
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+header_pages:
+  - projects.md
+  - about.md
