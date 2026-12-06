@@ -7,7 +7,7 @@ last_checked: 2026-12-05
 ---
 **What it is:** A set of free, open-source desktop apps ("Crafting Apps") that cover the same ground as Adobe and Microsoft Office: an image editor, a photo library and raw editor, a word processor, and about a dozen more.  
 **Who it's for:** Anyone paying Adobe and Microsoft every year just for basic photo editing and the occasional document.  
-**Why it's safe:** The code is public on GitHub under the MIT and Apache-2.0 licenses, the installers come straight from ArtCraft's own GitHub releases, and the apps run offline with no account.  
+**Why it's safe:** The code is public on GitHub under the MIT and Apache-2.0 licenses, the installers come straight from ArtCraft's own GitHub releases and are code-signed, the launcher checks each download against its published checksum before installing, and the apps run offline with no account.  
 **Official download:** [getartcraft.com](https://getartcraft.com/)  
 **Last checked:** {{ page.last_checked }}
 
@@ -41,9 +41,21 @@ That's roughly **$220–280 a year** back. The ArtCraft apps are free. The Prici
 3. Open the file that downloads (it ends in `.msi`) and click through the installer.
 4. You shouldn't get a warning. If Windows does show a blue "Windows protected your PC" box or anything else, **stop and call me**. Don't click "Run anyway."
 5. Open **ArtCraft Launcher** from the Start menu.
-6. Install **PhotoCraft**, **LightCraft** and **WordCraft**. The launcher keeps them up to date from then on.
+6. Press **Install** on the **PhotoCraft**, **LightCraft** and **WordCraft** cards. The launcher tells you when updates are out from then on.
 
 **On a Mac:** same steps, but click **All launcher downloads** under the button and pick the macOS file.
+
+## Walkthroughs
+
+ArtCraft's own guides are on the [Craft Wiki](https://craft.wiki/). Start with the "Getting started" pages.
+
+**PhotoCraft** (Photoshop): [Overview](https://craft.wiki/apps/photocraft/overview/) · [Getting started](https://craft.wiki/apps/photocraft/getting-started/) · [Install and update](https://craft.wiki/apps/photocraft/install-update/) · [Workflows](https://craft.wiki/apps/photocraft/workflows/) · [Troubleshooting](https://craft.wiki/apps/photocraft/troubleshooting/)
+
+**LightCraft** (Lightroom): [Overview](https://craft.wiki/apps/lightcraft/overview/) · [Getting started](https://craft.wiki/apps/lightcraft/getting-started/) · [Move over from Lightroom](https://craft.wiki/apps/lightcraft/lightroom/) · [Workflows](https://craft.wiki/apps/lightcraft/workflows/) · [Troubleshooting](https://craft.wiki/apps/lightcraft/troubleshooting/)
+
+**WordCraft** (Word): [Overview](https://craft.wiki/apps/wordcraft/overview/) · [Getting started](https://craft.wiki/apps/wordcraft/getting-started/) · [Get back unsaved work](https://craft.wiki/apps/wordcraft/recovery/) · [Workflows](https://craft.wiki/apps/wordcraft/workflows/) · [Troubleshooting](https://craft.wiki/apps/wordcraft/troubleshooting/)
+
+If you used Lightroom Classic, LightCraft can open your old catalog (the `.lrcat` file) directly without changing it. The "Move over from Lightroom" page walks through it.
 
 ## Before you cancel anything
 
